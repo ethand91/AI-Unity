@@ -1,0 +1,44 @@
+# ── Unity ────────────────────────────────────────────────────────────────────
+vrchat-world/[Ll]ibrary/
+vrchat-world/[Tt]emp/
+vrchat-world/[Oo]bj/
+vrchat-world/[Bb]uild/
+vrchat-world/[Bb]uilds/
+vrchat-world/[Ll]ogs/
+vrchat-world/[Uu]ser[Ss]ettings/
+vrchat-world/MemoryCaptures/
+vrchat-world/[Rr]ecordings/
+
+# Asset database
+vrchat-world/Assets/**/*.meta linguist-generated
+
+# Unity cache
+vrchat-world/.vsconfig
+vrchat-world/Assembly-CSharp*
+
+# ── VRChat SDK ───────────────────────────────────────────────────────────────
+# Don't commit SDK packages — VPM/VCC installs these
+vrchat-world/Packages/com.vrchat.*
+vrchat-world/Packages/com.unity.*
+
+# VPM lock (let VCC manage it)
+vrchat-world/Packages/vpm-manifest.json
+
+# ── OS garbage ───────────────────────────────────────────────────────────────
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# ── IDEs ─────────────────────────────────────────────────────────────────────
+.idea/
+.vscode/
+*.suo
+*.user
+*.userosscache
+*.sln.docstates
+*.csproj
+
+# ── Misc ─────────────────────────────────────────────────────────────────────
+*.log
+*.tmp
+*.swp

@@ -1,0 +1,21 @@
+{
+  "dependencies": {
+    "com.unity.render-pipelines.universal": "14.0.11",
+    "com.unity.ugui": "2.0.0",
+    "com.unity.modules.androidjni": "1.0.0",
+    "com.unity.modules.audio": "1.0.0",
+    "com.unity.modules.particlesystem": "1.0.0",
+    "com.unity.modules.physics": "1.0.0",
+    "com.unity.modules.physics2d": "1.0.0",
+    "com.unity.modules.video": "1.0.0"
+  },
+  "scopedRegistries": [
+    {
+      "name": "VRChat",
+      "url": "https://packages.vrchat.com/public",
+      "scopes": [
+        "com.vrchat"
+      ]
+    }
+  ]
+}

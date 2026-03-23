@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>🍸 Virtual Bar — VRChat Instance Launcher</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="bar">
+    <header class="bar-header">
+      <div class="neon-sign">🍸 The Virtual Bar</div>
+      <p class="tagline">Where every instance is a good time</p>
+    </header>
+
+    <main class="counter">
+      <section class="form-section">
+        <h2>Set Up Your Instance</h2>
+
+        <div class="field">
+          <label for="world-id">World ID</label>
+          <input
+            type="text"
+            id="world-id"
+            placeholder="wrld_xxxxxxxx-xxxx-xxxx-xxxx-xxxxxxxxxxxx"
+            spellcheck="false"
+          />
+        </div>
+
+        <div class="field-row">
+          <div class="field">
+            <label for="instance-type">Instance Type</label>
+            <select id="instance-type">
+              <option value="public">Public</option>
+              <option value="friends+">Friends+</option>
+              <option value="friends">Friends Only</option>
+              <option value="invite+">Invite+</option>
+              <option value="invite">Invite Only</option>
+              <option value="group">Group</option>
+              <option value="groupPublic">Group Public</option>
+            </select>
+          </div>
+
+          <div class="field">
+            <label for="region">Region</label>
+            <select id="region">
+              <option value="us">US West</option>
+              <option value="use">US East</option>
+              <option value="eu">Europe</option>
+              <option value="jp">Japan</option>
+            </select>
+          </div>
+        </div>
+
+        <div class="field">
+          <label for="instance-id">Instance ID <span class="hint">(optional — leave blank to generate)</span></label>
+          <div class="input-with-btn">
+            <input type="text" id="instance-id" placeholder="12345" maxlength="20" />
+            <button class="btn-small" onclick="generateInstanceId()">🎲 Random</button>
+          </div>
+        </div>
+
+        <div class="field">
+          <label for="user-id">Your User ID <span class="hint">(required for private instances)</span></label>
+          <input
+            type="text"
+            id="user-id"
+            placeholder="usr_xxxxxxxx-xxxx-xxxx-xxxx-xxxxxxxxxxxx"
+            spellcheck="false"
+          />
+        </div>
+      </section>
+
+      <section class="preview-section">
+        <h2>Instance Preview</h2>
+        <div class="instance-string" id="instance-preview">
+          <span class="placeholder">Fill in the fields above to preview your instance link</span>
+        </div>
+        <button class="btn-copy" onclick="copyToClipboard()" id="copy-btn" disabled>📋 Copy</button>
+      </section>
+
+      <div class="action-bar">
+        <button class="btn-launch" onclick="launchVRChat()" id="launch-btn" disabled>
+          🚀 Launch in VRChat
+        </button>
+        <button class="btn-secondary" onclick="resetForm()">🔄 Reset</button>
+      </div>
+
+      <div class="toast" id="toast"></div>
+    </main>
+
+    <footer class="bar-footer">
+      <p>Tip: VRChat must be installed for the launch button to work 🎮</p>
+    </footer>
+  </div>
+
+  <script src="app.js"></script>
+</body>
+</html>
